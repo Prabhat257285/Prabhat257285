@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+Hi, I'm Prabhat Pal 👋<br><br>.NET Developer | C# | ASP.NET MVC 5 | SQL Server<br><br>I'm a Software Developer currently working at NUIX Technologies, with 5 months of professional experience in software development.<br><br>I specialize in C#, ASP.NET MVC 5, ADO.NET, SQL Server, and backend application development. I enjoy building applications, implementing database operations, solving programming problems, and learning new technologies.<br><br>💼 Professional Experience<br><br>NUIX Technologies | .NET Development<br><br>5 months of professional experience.<br><br>Working on application development using .NET technologies.<br><br>Implementing CRUD operations.<br><br>Working with DataGrid for data management and presentation.<br><br>Understanding database connectivity and application workflows.<br><br>Improving coding, debugging, and problem-solving skills.<br><br>🛠️ Technical Skills<br><br>Programming Languages<br><br>C#<br><br>SQL<br><br>JavaScript<br><br>.NET Technologies<br><br>ASP.NET MVC 5<br><br>ASP.NET Web API (.NET Framework)<br><br>ADO.NET<br><br>Entity Framework<br><br>LINQ<br><br>Razor Views<br><br>Software Architecture<br><br>MVC Architecture<br><br>Repository Pattern<br><br>Service Layer<br><br>Dependency Injection<br><br>Object-Oriented Programming (OOP)<br><br>REST API<br><br>Database<br><br>Microsoft SQL Server<br><br>MySQL<br><br>Stored Procedures<br><br>Joins<br><br>Views<br><br>Functions<br><br>Database Design<br><br>Frontend Development<br><br>HTML5<br><br>CSS3<br><br>Bootstrap<br><br>JavaScript<br><br>jQuery<br><br>AJAX<br><br>DevExtreme DataGrid<br><br>Tools & Platforms<br><br>Visual Studio 2022<br><br>Visual Studio Code<br><br>SQL Server Management Studio<br><br>Postman<br><br>Git & GitHub<br><br>Azure DevOps
 
-<!--
-**Prabhat257285/Prabhat257285** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/prabhatpal257285) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Nanu257285@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Prabhat257285&theme=merko&hide_border=true&include_all_commits=false&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=Prabhat257285&theme=merko&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Prabhat257285&theme=merko&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=Prabhat257285&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
